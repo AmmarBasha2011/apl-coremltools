@@ -1,20 +1,20 @@
 {
-  "name": "coremltools",
-  "package": "coremltools",
-  "version": "1.0.0",
-  "title": "مكتبة coremltools — مكتبة coremltools للغة APL للغة APL",
-  "description": "مكتبة coremltools للغة APL. كلمات عربية للغة APL تلف حزمة coremltools.",
-  "entry": "coremltools_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "coremltools"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "coremltools"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-coremltools"
+ "name": "coremltools",
+ "package": "coremltools",
+ "version": "1.0.0",
+ "title": "مكتبة coremltools للغة APL",
+ "description": "مكتبة coremltools للغة APL. كلمات عربية للغة APL تلف حزمة coremltools.",
+ "entry": "coremltools_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "coremltools"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "coremltools"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-coremltools"
 }

@@ -3,7 +3,7 @@
  "package": "coremltools",
  "version": "1.0.0",
  "title": "مكتبة coremltools للغة APL",
- "description": "مكتبة coremltools للغة APL. كلمات عربية للغة APL تلف حزمة coremltools.",
+ "description": "أدوات تحويل الموديلات إلى Core ML بأسماء عربية: وحدات الحساب، واستراتيجيات التخصيص، وتكرار إعادة التشكيل.",
  "entry": "coremltools_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
